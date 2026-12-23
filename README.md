@@ -35,7 +35,7 @@ Scalone pull requesty:
 
 - **Chatwoot**: polskie znaki wpisywane z AltGr wywoływały skróty klawiszowe ([#15271](https://github.com/chatwoot/chatwoot/pull/15271))
 - **sigstore/model-transparency** (podpisywanie modeli ML): brakująca zależność pyOpenSSL ([#686](https://github.com/sigstore/model-transparency/pull/686))
-- **ESP32Marauder**: cache ustawień w RAM zamiast ciągłych odczytów z pamięci flash ([#1205](https://github.com/justcallmekoko/ESP32Marauder/pull/1205))
+- **ESP32Marauder**: cache ustawień w RAM zamiast parsowania całego JSON-a (i alokacji na stercie) przy każdym odczycie ustawienia ([#1205](https://github.com/justcallmekoko/ESP32Marauder/pull/1205))
 - **PhotoCraft** (edytor zdjęć w Rust): odczyt i zapis klatek DPX ([#4104](https://github.com/storytold/photocraft/pull/4104)), ostrzeżenie o utracie bitów przy zapisie DPX/Cineon ([#8793](https://github.com/storytold/photocraft/pull/8793)), fonty w imporcie SVG ([#4219](https://github.com/storytold/photocraft/pull/4219))
 
 Zgłoszone błędy w narzędziach do bezpieczeństwa AI:
